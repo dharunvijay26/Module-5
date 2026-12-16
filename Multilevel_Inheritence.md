@@ -56,7 +56,8 @@ print(gc.getName(), gc.getAge(), gc.getLocation())
 
 ## Sample Output
 
-<img width="1255" height="244" alt="image" src="https://github.com/user-attachments/assets/aeafe2d3-d7e8-4678-8c9b-00a7a6fba662" 
+<img width="1255" height="244" alt="image" src="https://github.com/user-attachments/assets/a0236492-4188-40a5-b3e3-6d4574aecdb9" />
+
 ##Result
 ```
 program has been executed
